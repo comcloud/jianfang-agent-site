@@ -1,5 +1,5 @@
-:HL["/jianfang-agent-site/_next/static/chunks/0otec4sj8gkfe.css","style"]
+:HL["/jianfang-agent-site/_next/static/chunks/22naq2le7rdaj.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"products/xinshitong","s":[]},"h":112,"c":"$Q2"}]]
-0:{"b":"o2PCzPy46Icilf9ZUxRt6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"imbggDi1NP36ZyLJkf-EM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
