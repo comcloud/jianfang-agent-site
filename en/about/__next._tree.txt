@@ -1,5 +1,5 @@
-:HL["/jianfang-agent-site/_next/static/chunks/09r-bmdq1vlzh.css","style"]
+:HL["/jianfang-agent-site/_next/static/chunks/0qrb7lw_q9j08.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"en/about","s":[]},"h":112,"c":"$Q2"}]]
-0:{"b":"BbPqEeraI7tG1wqx_nERw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5kmbTsTocpd0noV_HQa_4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
