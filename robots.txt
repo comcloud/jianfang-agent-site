@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://comcloud.github.io/jianfang-agent-site/sitemap.xml
